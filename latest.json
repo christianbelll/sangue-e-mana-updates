@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "patch": {
-    "app_code": 50704,
-    "revision": 2,
+    "app_code": 50705,
+    "revision": 3,
     "race_spins": 20
   },
   "apk": {
