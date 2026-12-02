@@ -4,5 +4,12 @@
     "app_code": 50704,
     "revision": 1,
     "race_spins": 29
+  },
+  "apk": {
+    "version": "0.5.7.4",
+    "code": 50705,
+    "bytes": 141795215,
+    "sha256": "1f17154ab4ceb29b5ea6c08b79564d46dfa0b353bfff093ebe25e601a2c067c7",
+    "url": "https://github.com/christianbelll/sangue-e-mana-updates/releases/download/v0.5.7.4/Sangue-e-Mana-test.apk"
   }
 }
