@@ -6,10 +6,10 @@
     "race_spins": 20
   },
   "apk": {
-    "version": "0.5.7.4",
-    "code": 50705,
-    "bytes": 141795215,
-    "sha256": "1f17154ab4ceb29b5ea6c08b79564d46dfa0b353bfff093ebe25e601a2c067c7",
-    "url": "https://github.com/christianbelll/sangue-e-mana-updates/releases/download/v0.5.7.4/Sangue-e-Mana-test.apk"
+    "version": "0.6.0",
+    "code": 60000,
+    "bytes": 224358123,
+    "sha256": "7d1c6471d7f3cf48b28ce384b36851e5600db85fcf4b6be8c9d571dc1f9096a4",
+    "url": "https://github.com/christianbelll/sangue-e-mana-updates/releases/download/v0.6.0/Sangue-e-Mana-test.apk"
   }
 }
